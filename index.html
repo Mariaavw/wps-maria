@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tes Kecepatan Hitung WPM</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="waves">
+        <svg viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+            <defs>
+                <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s 58 18 88 18 58-18 88-18 58 18 88 18 v44h-352z" />
+            </defs>
+            <g class="parallax">
+                <use xlink:href="#gentle-wave" x="48" y="0" />
+                <use xlink:href="#gentle-wave" x="48" y="3" />
+                <use xlink:href="#gentle-wave" x="48" y="5" />
+                <use xlink:href="#gentle-wave" x="48" y="7" />
+            </g>
+        </svg>
+    </div>
+
+    <div class="container">
+        <h1>🚀 Tes Kecepatan Menghitung Kata</h1>
+        <p class="description">Uji seberapa cepat Anda dapat mengetikkan teks di bawah ini.</p>
+
+        <div class="typing-area">
+            <p id="target-text">Teks akan dimuat di sini...</p>
+            <textarea id="typing-input" placeholder="Mulai mengetik di sini..." rows="5" disabled></textarea>
+        </div>
+
+        <div class="controls">
+            <button id="start-btn">Mulai Tes</button>
+            <button id="reset-btn" disabled>Ulangi</button>
+        </div>
+        
+        <div id="result-box" class="result-box hidden">
+            <h3>Hasil Tes Anda</h3>
+            <p>Kecepatan: <span id="wpm-result">0</span> WPM</p>
+            <p>Akurasi: <span id="accuracy-result">0</span>%</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>copyright 2025, made by love</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
